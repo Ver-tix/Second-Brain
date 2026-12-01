@@ -7,9 +7,7 @@ tipo:
   - MOC
 ---
 # Summary
-## Módulo 0
-- 
-## Módulo 1
+## Módulo 1 - As Informações mais Importantes do Curso
 - 
 ## Módulo 2
 - 
