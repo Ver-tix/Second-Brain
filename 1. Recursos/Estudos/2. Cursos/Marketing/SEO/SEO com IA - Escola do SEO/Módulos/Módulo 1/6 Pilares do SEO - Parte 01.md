@@ -55,5 +55,5 @@ Veja o site `hobbytt.com.br`:
 ## 5 e 6. Conteúdo de Qualidade e Constância no Conteúdo de Qualidade
 ### Exemplo Bom - Loja de Artigos de Ping Pong
 Ainda no site `hobbytt.com.br`:
-- No blog deles, você vê claramente conteúdos de qualidade (dicas de jogadas de tênis de mesa, eventos importantes de ping pong, modelos de bolinha ...) sendo postados, e num ritmo constante (numa faixa a cada 3 ou 4 )
+- No blog deles, você vê claramente conteúdos de qualidade (dicas de jogadas de tênis de mesa, eventos importantes de ping pong, modelos de bolinha ...) sendo postados, e num ritmo constante (de um post mensal)
 
