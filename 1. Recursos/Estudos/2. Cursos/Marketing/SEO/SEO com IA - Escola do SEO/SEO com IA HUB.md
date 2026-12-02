@@ -8,8 +8,8 @@ tipo:
 ---
 # Summary
 ## Módulo 1 - As Informações mais Importantes do Curso
-- [[6 Pilares do SEO - Parte 01]]
-- [[6 Pilares do SEO - Parte 02]]
+- [[1. 6 Pilares do SEO - Parte 01]]
+- [[2. 6 Pilares do SEO - Parte 02]]
 ## Módulo 2
 - 
 ## Módulo 3
