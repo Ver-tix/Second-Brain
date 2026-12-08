@@ -5,7 +5,7 @@ tags:
   - canais
 tipo:
   - fonte
-description: Esse prompt acessa a url, e sugere três opções otimizadas
+description: Esse prompt acessa a url, e sugere três opções otimizadas. Enquanto na primeira aula criamos do zero, na segunda melhoramos o que já existe
 ---
 >[!prompt] prompt
 >Preciso otimizar o título de uma página para SEO. Seja um excelente profissional de seo e de marketing de conteúdo.
