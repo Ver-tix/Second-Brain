@@ -7,7 +7,7 @@ tipo:
   - fonte
 description: Esse prompt acessa a url, e sugere três opções otimizadas. Enquanto na primeira aula criamos do zero, na segunda melhoramos o que já existe
 ---
->[!prompt] prompt
+>[!prompt] Prompt
 >Preciso otimizar o título de uma página para SEO. Seja um excelente profissional de seo e de marketing de conteúdo.
 >
 >Acesse a URL: [endereço do site] e verifique o título atual da página.
