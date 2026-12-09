@@ -8,7 +8,7 @@ tipo:
 description: "Ferramenta no ChatGPT de SEO: https://chatgpt.com/g/g-RMvNyF8gj-title-pro-seo-e-ctr"
 ---
 >[!prompt] Prompt
->Por favor, atue como um profissional de SEO e marketing de conteúdo. Crie até 10 títulos otimizados que incluam o termo-chave principal '[Implante Dentário em Blumenau]'. Divida-os da seguinte forma:
+>Por favor, atue como um profissional de SEO e marketing de conteúdo. Crie até 10 títulos otimizados que incluam o termo-chave principal '[termo-chave principal aqui]'. Divida-os da seguinte forma:
 >
 >5 títulos focados em SEO: otimizados com palavras-chave relevantes e melhores práticas de SEO.
 >
